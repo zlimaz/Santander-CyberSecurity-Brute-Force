@@ -1,0 +1,36 @@
+# Roteiro do Desafio de Brute Force - DIO Santander CyberSecurity
+
+## Fase 1: Estrutura do Projeto (Concluído)
+- [x] Inicializar repositório Git
+- [x] Criar diretório 'wordlists'
+- [x] Criar diretório 'images'
+- [x] Criar 'wordlists/usuarios.txt' com conteúdo inicial
+- [x] Criar 'wordlists/senhas.txt' com conteúdo inicial
+- [x] Criar 'README.md' com estrutura básica
+- [x] Criar 'roteiro.txt' para acompanhamento
+
+## Fase 2: Ataque de Força Bruta em FTP (Concluído)
+- [x] Documentar o cenário de ataque FTP no README.md
+- [x] Adicionar usuários e senhas relevantes para o teste FTP nas wordlists
+- [x] Gerar e executar o comando Medusa para o ataque FTP
+- [x] Documentar o comando e os resultados (sucesso/falha) no README.md
+- [x] Adicionar screenshot do resultado em /images (opcional)
+- [x] Escrever recomendações de mitigação para FTP no README.md
+
+## Fase 3: Ataque de Força Bruta em Formulário Web (DVWA) (Concluído)
+- [x] Documentar o cenário de ataque web no README.md
+- [x] Gerar e executar o comando Medusa para o ataque web
+- [x] Documentar o comando e os resultados no README.md
+- [x] Escrever recomendações de mitigação para ataques web no README.md
+
+## Fase 4: Ataque de Password Spraying em SMB (Concluído)
+- [x] Documentar o cenário de ataque SMB no README.md
+- [x] Gerar e executar o comando Medusa para o ataque SMB
+- [x] Documentar o comando e os resultados no README.md
+- [x] Escrever recomendações de mitigação para SMB no README.md
+
+## Fase 5: Finalização e Entrega
+- [ ] Revisar todo o conteúdo do README.md
+- [ ] Adicionar todos os arquivos ao Git (git add .)
+- [ ] Fazer o commit final (git commit -m "Finaliza desafio prático de brute force")
+- [ ] Fornecer instruções para o push para o repositório remoto no GitHub

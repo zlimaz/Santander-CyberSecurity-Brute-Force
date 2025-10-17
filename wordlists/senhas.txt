@@ -1,0 +1,7 @@
+admin
+password
+123456
+senh
+test
+123
+msfadmin
