@@ -47,13 +47,11 @@ O Medusa encontrou com sucesso as credenciais de acesso:
 ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]
 ```
 
-`[INSERIR PRINT AQUI: Resultado do comando Medusa com a mensagem de SUCESSO]`
 
 ### Passo 3: Validação do Acesso
 
 Para confirmar o sucesso, utilizamos as credenciais encontradas para logar no servidor FTP, o que resultou em um `Login successful`.
 
-`[INSERIR PRINT AQUI: Tela de login do FTP com a mensagem "Login successful"]`
 
 ### Recomendações de Mitigação
 
@@ -97,13 +95,11 @@ O comando funcionou, identificando a credencial correta para o DVWA:
 ACCOUNT FOUND: [http] Host: 192.168.56.101 User: admin Password: password [SUCCESS]
 ```
 
-`[INSERIR PRINT AQUI: Resultado do comando Medusa com a mensagem de SUCESSO para o DVWA]`
 
 ### Passo 3: Validação do Acesso
 
 Para validar, usamos as credenciais `admin` e `password` na página de exercício de "Brute Force" e recebemos a mensagem de sucesso: "Welcome to the password protected area admin".
 
-`[INSERIR PRINT AQUI: Tela do DVWA com a mensagem "Welcome..."]`
 
 ### Recomendações de Mitigação
 
@@ -148,7 +144,6 @@ O Medusa, usando o módulo correto, encontrou com sucesso uma credencial com pri
 ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
 ```
 
-`[INSERIR PRINT AQUI: Resultado do comando Medusa com a mensagem de SUCESSO para o SMB]`
 
 ### Passo 3: Validação do Acesso
 
@@ -159,7 +154,6 @@ Para validar o acesso, usamos o `smbclient` para listar os compartilhamentos do 
 smbclient -L //192.168.56.101 -U msfadmin
 ```
 
-`[INSERIR PRINT AQUI: Saída do smbclient listando os compartilhamentos]`
 
 ### Recomendações de Mitigação
 
